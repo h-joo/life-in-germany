@@ -61,6 +61,18 @@ There are usually no attendance check in German University courses.
 
 ### Tuition fee
 
+Most public universities in Germany (across 15 of the 16 federal states) do not charge general tuition fees for undergraduate or consecutive Master's programs, regardless of nationality. Students typically only pay a **semester contribution (Semesterbeitrag)** of around €150–€400 per semester, which usually covers student union fees and a public transit ticket (often including the Deutschlandticket).
+
+Main exceptions to keep in mind (as of 2026):
+- **Baden-Württemberg:** Non-EU/EEA international students pay €1,500 per semester at public universities.
+- **Technical University of Munich (TUM):** Charges international tuition fees (€2,000–€6,000 per semester depending on the degree program) for newly enrolled non-EU students.
+- **Blocked Account (Sperrkonto):** For student visa proof of financial resources, the standard requirement is **€11,904 per year** (€992/month).
+
+Helpful free reference links:
+- [DAAD Tuition Fees Overview](https://www.daad.de/en/studying-in-germany/universities/tuition-fees/) — Official DAAD guide on public tuition and semester fees.
+- [2026 Germany Public Tuition & Study Costs by State](https://studyingermanyhub.com/research/germany-study-costs-2026) — Open state-by-state breakdown of all 16 federal states, semester fees, and 2026 blocked account figures.
+- [Bavarian Formula German GPA Calculator](https://studyingermanyhub.com/ects) — Free calculator for converting foreign grades to the German 1.0–4.0 scale used by uni-assist and public universities.
+
 ### Housing
 
 ### Insurance
